@@ -1,0 +1,203 @@
+.navbar-main {
+  position: relative;
+  width: 100%;
+  height: 80px;
+  background-color: #c5062e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+.nav-links-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-link-base {
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 500;
+  padding: 10px 0;
+  margin: 0 30px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  position: relative;
+  z-index: 10;
+}
+
+.nav-link-inactive {
+  color: black !important;
+  opacity: 0.85;
+}
+.nav-link-inactive:hover {
+  opacity: 1;
+  color: white !important;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.nav-link-active {
+  color: white !important;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.9),
+    0 0 20px rgba(255, 255, 255, 0.6);
+}
+
+.active-tab-indicator {
+  position: absolute;
+  bottom: 20px;
+  height: 4px;
+  background-color: white;
+  border-radius: 4px;
+  transition: left 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    width 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+  pointer-events: none;
+  z-index: 5;
+}
+
+.navbar-actions {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  z-index: 20;
+}
+
+.user-dropdown-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.user-icon-button {
+  color: black;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.user-icon-button:hover {
+  color: white;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.8));
+}
+
+.user-dropdown-menu {
+  position: absolute;
+  right: 0;
+  top: 160%;
+  background-color: white;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  width: 180px;
+  z-index: 100;
+  overflow: hidden;
+  padding: 5px 0;
+}
+
+.user-dropdown-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-button {
+  width: 100%;
+  padding: 12px 16px;
+  text-align: left;
+  color: #333;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.dropdown-button:hover {
+  background-color: #f3f4f6;
+  color: #c5062e;
+}
+
+.admin-login-item {
+  border-top: 1px solid #eee;
+  margin-top: 4px;
+}
+.admin-btn {
+  font-size: 13px;
+  color: #666;
+}
+
+.logout-confirm-modal {
+  position: relative;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 28rem;
+  padding: 2.5rem 2rem 2rem 2rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logout-confirm-modal .confirmation-modal-header {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.logout-confirm-modal .confirmation-modal-text {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  margin-bottom: 2rem;
+  color: #555;
+  text-align: center;
+}
+
+.logout-confirm-modal .confirmation-modal-actions {
+  display: flex;
+  column-gap: 2rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.logout-confirm-modal .confirm-button-cancel {
+  background-color: #6b7280;
+  color: white;
+  width: 45%;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+}
+.logout-confirm-modal .modal-button-update {
+  background-color: #c5062e;
+  color: white;
+  width: 45%;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+}

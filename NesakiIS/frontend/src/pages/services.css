@@ -1,0 +1,359 @@
+.services-page {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  padding-bottom: 4rem;
+  color: #333;
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  min-height: 100vh;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.content-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.services-page .section-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: black;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  width: 100%; /* Ensures it spans the full width to center properly */
+  max-width: none; /* Removes any width restrictions from other pages */
+}
+
+.services-page .section-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: none;
+  color: #444;
+  display: block;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.slots-container {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.slot-pill {
+  background-color: #c5062e;
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.5rem 2rem;
+  border-radius: 50px;
+  display: inline-block;
+  box-shadow: 0 4px 6px rgba(197, 6, 46, 0.2);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.service-card {
+  background-color: #c5062e; /* Red Background */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  /* The white frame inside the red card */
+  border: 4px solid white;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px rgba(197, 6, 46, 0.3);
+  z-index: 20;
+}
+
+.card-img-wrapper {
+  position: relative;
+  width: 100%;
+  background-color: white;
+  margin: 1rem 1rem 0 1rem; /* Creates the gap between image and card edge */
+  width: calc(100% - 2rem); /* Adjust width for margin */
+}
+
+.aspect-tall {
+  padding-top: 125%; /* 4:5 Ratio */
+}
+
+.aspect-wide {
+  padding-top: 85%; /* Wider Ratio */
+}
+
+.card-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-img-contain {
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* --- CARD TEXT --- */
+.card-content {
+  padding: 1.5rem;
+  text-align: center;
+  color: white;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.1rem;
+  margin-top: auto;
+  color: white;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.8),
+    0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+.card-price {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0.2rem;
+}
+
+.card-desc {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 95%;
+}
+
+.others-wrapper {
+  background-color: white;
+  padding: 2.5rem;
+  margin: 2rem auto;
+  margin-top: 1rem;
+  max-width: 1000px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* The Grid */
+.others-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 Columns */
+  gap: 2rem; /* Space between cards */
+  align-items: start; /* IMPORTANT: Lets cards be different heights */
+}
+
+@media (max-width: 768px) {
+  .others-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.service-card {
+  background-color: #c5062e;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  /* Optional: Add a subtle border radius if you want it less sharp */
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  height: 100%; /* IMPORTANT: Ensures cards in the same row are equal height */
+}
+
+.card-img-white-bg {
+  background-color: white;
+  position: relative;
+
+  margin: 1.5rem 1.5rem 0 1.5rem;
+  width: calc(100% - 3rem);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0; /* CHANGED: Remove padding so image can touch edges if needed */
+  overflow: hidden; /* Prevents image spillover */
+}
+
+/* The Image Styling */
+.img-contain {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.1));
+
+  /* NEW: Scaling tweak to reduce white space */
+  transform: scale(
+    0.95
+  ); /* Slight breathing room, change to 1.0 for full bleed */
+}
+
+.pixel-scale {
+  transform: scale(1.1); /* Zoom in slightly so it fills the box better */
+}
+
+.info-section {
+  background-color: white;
+  border: 60px solid #c5062e; /* Red Border Frame */
+  padding: 2.5rem;
+  margin-top: 3rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* The Grid for the Top Section */
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem; /* Adjust this to bring groups closer/further */
+  margin-bottom: 0;
+}
+
+.info-group {
+  margin-bottom: 0;
+}
+
+.info-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #c5062e; /* Red Title */
+  margin-bottom: 0.1rem;
+  margin-top: 0.2rem;
+  text-transform: uppercase;
+}
+
+.info-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  color: #555;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.info-list li {
+  margin-bottom: 0.2rem;
+}
+
+.policy-section {
+  background-color: white;
+  border: 60px solid #c5062e; /* Red Border Frame */
+  padding: 3rem; /* You can change this padding independently now */
+  margin-top: 0rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* The Red Note Box inside Policy */
+.policy-notice-box {
+  border: 2px solid #c5062e;
+  padding: 1.7rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: #333;
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.policy-header {
+  font-size: 2rem;
+  font-weight: 800;
+  color: black;
+  margin-bottom: 1rem;
+  margin-top: 0.5rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.policy-group {
+  margin-bottom: 2rem;
+}
+
+.policy-title {
+  font-size: 1.3rem;
+  font-weight: 780;
+  color: #333; /* Black Title */
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.policy-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.policy-list li {
+  margin-bottom: 0.5rem;
+}
+
+.divider {
+  border: none;
+  height: 15px; /* Thickness of the line */
+  background-color: black; /* The Black Color */
+  margin: 4rem 0; /* Spacing above and below the line */
+  width: 100%; /* stretches across the whole container */
+  border-radius: 10px; /* Optional: Rounds the edges slightly */
+  opacity: 1;
+}
+.services-footer {
+  text-align: center;
+  padding: 3rem 0;
+}
+.btn-return-top {
+  background-color: #c5062e;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-return-top:hover {
+  background-color: #9e0324;
+  transform: translateY(-2px);
+}

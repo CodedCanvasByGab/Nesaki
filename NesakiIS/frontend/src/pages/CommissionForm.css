@@ -1,0 +1,372 @@
+.commission-page {
+  background-color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.fade-in {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.main-content {
+  max-width: 90rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 900px) {
+  .main-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+  }
+}
+
+.image-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 900px) {
+  .image-section {
+    margin-bottom: 0;
+    width: 45%;
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+.commission-image {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 500px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.1));
+}
+
+@media (min-width: 700px) {
+  .commission-image {
+    max-height: 60vh;
+  }
+}
+
+.commission-form {
+  width: 100%;
+  max-width: 32rem;
+}
+@media (min-width: 900px) {
+  .commission-form {
+    width: 50%;
+  }
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-label {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  color: #1f2937;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
+
+.type-label {
+  margin-bottom: 0.5rem;
+}
+
+.radio-grid-container {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 28rem;
+  max-height: 14rem;
+  overflow-y: auto;
+  border: 1px solid #d1d5db;
+  border-radius: 0.25rem;
+  padding: 1rem;
+}
+
+@media (min-width: 640px) {
+  .radio-grid-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+}
+
+.radio-input {
+  margin-right: 0.5rem;
+}
+
+.form-submit-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submit-button {
+  background-color: #d0021b;
+  color: white;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  transition: background-color 0.15s ease-in-out;
+  border: none;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background-color: #a80015;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(60, 60, 60, 0.5);
+  z-index: 50;
+}
+
+.modal-overlay-dark {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 50;
+}
+
+.payment-modal {
+  background-color: white;
+  max-width: 20rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem;
+  border-radius: 0.375rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  position: relative;
+}
+
+.modal-close-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  color: #6b7280;
+  font-size: 1.25rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-title {
+  text-align: center;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.price-display-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.price-label {
+  width: 8rem;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
+
+.price-input-wrapper {
+  display: flex;
+  width: 100%;
+  max-width: 11.25rem;
+}
+
+.price-input {
+  border: 1px solid black;
+  width: 100%;
+  padding-left: 0.5rem; /* pl-2 */
+  padding-top: 0.25rem; /* py-1 */
+  padding-bottom: 0.25rem; /* py-1 */
+  font-size: 0.875rem; /* text-sm */
+  border-top-left-radius: 0.25rem; /* rounded-l */
+  border-bottom-left-radius: 0.25rem; /* rounded-l */
+}
+
+.currency-select {
+  border: 1px solid black;
+  border-left: none;
+  background-color: white;
+  font-size: 0.875rem; /* text-sm */
+  padding-left: 0.5rem; /* px-2 */
+  padding-right: 0.5rem; /* px-2 */
+  border-top-right-radius: 0.25rem; /* rounded-r */
+  border-bottom-right-radius: 0.25rem; /* rounded-r */
+}
+
+.modal-actions {
+  /* Aligns the single button in the center */
+  display: flex;
+  justify-content: center;
+}
+
+.btn-submit-request {
+  background-color: #4b5563; /* bg-gray-600 */
+  color: white;
+  font-size: 0.75rem; /* text-xs */
+  border-radius: 9999px; /* rounded-full */
+  padding: 0.5rem 1rem; /* px-4 py-2 */
+  border: none;
+  cursor: pointer;
+}
+
+/* NEW STYLE for full-width submit button after Pay Now is removed */
+.btn-submit-request-full {
+  background-color: #c8102e; /* Red color for main action */
+  color: white;
+  font-size: 0.75rem; /* text-xs */
+  font-weight: 600;
+  border-radius: 9999px; /* rounded-full */
+  padding: 0.5rem 1.25rem; /* px-5 py-2 */
+  border: none;
+  cursor: pointer;
+  width: 100%; /* Make it fill the container */
+}
+
+/* Success Modal Box */
+.success-modal {
+  background-color: white;
+  padding: 1.5rem; /* p-6 */
+  border-radius: 0.375rem; /* rounded-md */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  max-width: 24rem; /* max-w-sm */
+  width: 100%;
+  text-align: center;
+}
+
+.modal-title-success {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 600; /* font-semibold */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.modal-message {
+  text-align: center;
+  font-size: 0.875rem; /* text-sm */
+  margin-bottom: 1.5rem; /* mb-6 */
+}
+
+.btn-done {
+  background-color: #d0021b; /* bg-[#d0021b] */
+  color: white;
+  font-weight: 600; /* font-semibold */
+  border-radius: 9999px; /* rounded-full */
+  padding: 0.5rem 1.5rem; /* px-6 py-2 */
+  font-size: 0.875rem; /* text-sm */
+  border: none;
+  cursor: pointer;
+}
+
+/* Slots Full Modal Box */
+.slots-full-modal {
+  background-color: white;
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04); /* shadow-lg */
+  padding: 1.5rem; /* p-6 */
+  max-width: 28rem; /* max-w-md */
+  width: 100%;
+  position: relative;
+  text-align: center;
+}
+
+.modal-title-error {
+  font-size: 1.125rem; /* text-lg */
+  font-weight: 600; /* font-semibold */
+  color: #1f2937; /* text-gray-800 */
+  margin-bottom: 0.5rem; /* mb-2 */
+}
+
+.modal-message-error {
+  color: #374151;
+}
+
+.btn-error-close {
+  margin-top: 1rem;
+  background-color: #d0021b;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: none;
+  cursor: pointer;
+}
+
+.bottom-text-container {
+  width: 100%;
+  text-align: center;
+  padding: 2rem 0.1rem;
+  margin-top: auto;
+}
+
+.disclaimer-text {
+  color: #9ca3af;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.disclaimer-text strong {
+  font-weight: 700;
+  color: #6b7280;
+}

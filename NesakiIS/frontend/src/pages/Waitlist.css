@@ -1,0 +1,151 @@
+/* --- Base Styles --- */
+.waitlist-page {
+  background-color: white;
+  color: black;
+  font-family: sans-serif;
+}
+
+.loading-text {
+  text-align: center;
+  margin-top: 2.5rem; /* mt-10 (40px) */
+}
+
+/* --- Work Queue Container --- */
+.waitlist-container {
+  max-width: 56rem; /* max-w-4xl (896px) */
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2.5rem; /* mt-10 */
+  padding: 1.5rem; /* p-6 */
+  border: 1px solid #c5062e;
+  position: relative;
+  margin-bottom: 5rem; /* mb-20 */
+}
+
+.queue-header-title {
+  font-size: 1rem; /* text-base */
+  font-weight: 400; /* font-normal */
+  margin-bottom: 0.25rem; /* mb-1 */
+  color: #c5062e;
+}
+
+.queue-header-subtitle {
+  font-size: 0.75rem; /* text-xs */
+  color: #5d5d5d; /* text-gray-600 (approximated) */
+  margin-bottom: 1.5rem; /* mb-6 */
+  max-width: 28rem; /* max-w-xl (approximated) */
+}
+
+/* --- Filter Buttons --- */
+.filter-buttons-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* space-x-2 */
+  margin-bottom: 1.5rem; /* mb-6 */
+  font-size: 0.875rem; /* text-sm */
+}
+
+.filter-label {
+  color: #c5062e;
+}
+
+.filter-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6b7280; /* text-gray-500 (approximated) */
+  text-decoration: underline;
+  transition: color 0.15s ease-in-out;
+}
+
+.filter-button:hover {
+  color: #c5062e;
+}
+
+.filter-button-active {
+  font-weight: bold;
+}
+
+/* --- Queue Cards Grid --- */
+.queue-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem; /* gap-4 */
+  min-height: 300px;
+  transition: all 0.3s ease-in-out;
+}
+
+@media (min-width: 640px) {
+  .queue-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* sm:grid-cols-2 */
+  }
+}
+
+@media (min-width: 1024px) {
+  .queue-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* lg:grid-cols-3 */
+  }
+}
+
+/* --- Individual Card --- */
+.queue-card {
+  border: 1px solid #c5062e;
+  border-radius: 0.5rem; /* rounded-lg */
+  padding: 1rem; /* px-4 py-4 */
+  font-size: 0.75rem; /* text-xs */
+  text-align: center;
+  height: 8rem; /* h-32 */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-client-name {
+  font-weight: 600; /* font-semibold */
+}
+
+.card-service-type {
+  font-style: italic;
+  color: #5d5d5d; /* text-gray-600 (approximated) */
+}
+
+.card-last-updated {
+  font-size: 0.625rem; /* text-[10px] */
+  color: #888888; /* text-gray-500 (approximated) */
+  margin-top: 0.25rem; /* mt-1 */
+}
+
+.card-status-tag {
+  margin-top: 0.5rem; /* mt-2 */
+  display: inline-block;
+  padding: 0.25rem 0.5rem; /* px-2 py-1 */
+  font-size: 0.625rem; /* text-[10px] */
+  border-radius: 9999px; /* rounded-full */
+}
+
+/* --- Status Colors (from getStatusClass) --- */
+.status-pending {
+  background-color: #808080;
+  color: white;
+}
+
+.status-ready {
+  background-color: #2ec56a;
+  color: white;
+}
+
+.status-wip {
+  /* work in progress */
+  background-color: #ff5c8d;
+  color: white;
+}
+
+.status-completed {
+  background-color: #9e0041;
+  color: white;
+}
+
+.status-default {
+  background-color: #d1d5db; /* bg-gray-300 (approximated) */
+  color: black;
+}
